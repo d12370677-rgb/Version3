@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>情緒法院｜書寫區</title>
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+  <main class="scene" aria-label="書寫區">
+    <section class="panel" id="writePanel">
+      <h1 class="head">書寫區</h1>
+      <p class="sub">不用整理，寫多寫少都可以。</p>
+
+      <div id="formBlock">
+        <textarea id="textInput" placeholder="在這裡寫下來……（不限字數）"></textarea>
+        <div style="height:14px"></div>
+        <div class="btnCol">
+          <button class="btn" id="submitBtn" type="button">送出</button>
+          <button class="btn" id="backBtn" type="button">回到入口</button>
+        </div>
+      </div>
+
+      <div id="resultBlock" class="hidden">
+        <div class="result" id="resultText">他消失了</div>
+        <div style="height:16px"></div>
+        <div class="btnCol hidden" id="afterBtns">
+          <button class="btn" id="againBtn" type="button">再一次</button>
+          <button class="btn" id="doneBtn" type="button">這樣就好</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/write.js"></script>
+</body>
+</html>
